@@ -40,7 +40,7 @@ export default function DashboardShell({
           <Sparkles size={22} className="text-white" />
         </div>
         <div>
-          <h1 className="text-lg font-bold tracking-tight">CleanQuote</h1>
+          <h1 className="text-lg font-bold tracking-tight">BookMyClean</h1>
           <p className="text-xs text-slate-400">Business made simpler</p>
         </div>
       </div>

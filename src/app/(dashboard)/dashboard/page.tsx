@@ -92,7 +92,7 @@ export default function DashboardPage() {
 
         <div className="flex flex-wrap gap-3">
           <Link
-            href="/customers"
+            href="/dashboard/customers"
             className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 shadow-sm hover:bg-slate-50"
           >
             <Users size={17} />
@@ -205,7 +205,7 @@ export default function DashboardPage() {
               <ArrowUpRight size={17} className="text-slate-400" />
             </Link>
 
-            <Link href="/customers" className="flex items-center gap-3 rounded-xl border border-slate-200 p-4 transition hover:border-blue-300 hover:bg-blue-50">
+            <Link href="/dashboard/customers" className="flex items-center gap-3 rounded-xl border border-slate-200 p-4 transition hover:border-blue-300 hover:bg-blue-50">
               <div className="rounded-lg bg-blue-50 p-2.5 text-blue-600">
                 <Users size={20} />
               </div>
@@ -234,7 +234,7 @@ export default function DashboardPage() {
               <p className="text-sm font-semibold">Keep things organised</p>
             </div>
             <p className="mt-2 text-xs leading-5 text-slate-400">
-              Keep your quotes and invoices in one place with CleanQuote.
+              Keep your quotes and invoices in one place with BookMyClean.
             </p>
           </div>
         </div>
@@ -282,7 +282,7 @@ export default function DashboardPage() {
 
       {/* Footer */}
       <footer className="flex flex-col justify-between gap-2 border-t border-slate-200 pt-5 text-xs text-slate-400 sm:flex-row">
-        <p>© 2026 CleanQuote. Built for Australian cleaning businesses.</p>
+        <p>© 2026 Bookmyclean. Built for Australian cleaning businesses.</p>
         <p>All amounts displayed in AUD.</p>
       </footer>
     </div>

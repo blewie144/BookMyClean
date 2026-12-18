@@ -3,7 +3,7 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 ## About The App 
 Simple quoting and invoicing for Australian residential cleaning businesses.
 
-CleanQuote is a SaaS application designed to help independent cleaners and small cleaning businesses streamline their quoting and invoicing workflows. Create professional quotes, send them to customers, convert accepted quotes into invoices, and track payments — all from one place.
+BookMyClean is a SaaS application designed to help independent cleaners and small cleaning businesses streamline their quoting and invoicing workflows. Create professional quotes, send them to customers, convert accepted quotes into invoices, and track payments — all from one place.
 
 🚧 Status: In development
 
@@ -11,7 +11,7 @@ Overview
 
 Many small cleaning businesses rely on spreadsheets, manual calculations, and disconnected tools to manage quotes and invoices.
 
-CleanQuote aims to simplify this process with a purpose-built platform that makes managing customer documents faster, easier, and more professional.
+BookMyClean aims to simplify this process with a purpose-built platform that makes managing customer documents faster, easier, and more professional.
 
 The project is being developed with a focus on usability, maintainability, security, and modern full-stack engineering practices.
 
@@ -93,7 +93,7 @@ Deployment
 
 Architecture
 
-CleanQuote is being designed as a modular monolithic application using Next.js and Supabase.
+BookMyClean is being designed as a modular monolithic application using Next.js and Supabase.
 
 Core application modules include:
 

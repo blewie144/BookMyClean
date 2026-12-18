@@ -56,7 +56,7 @@ export default function SignupPage() {
     <div className="min-h-screen bg-slate-50 flex items-center justify-center p-5">
       <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
         <div className="mb-8">
-          <h1 className="text-2xl font-bold text-slate-900">CleanQuote</h1>
+          <h1 className="text-2xl font-bold text-slate-900">BookMyClean</h1>
           <p className="mt-2 text-sm text-slate-500">
             Create your cleaning business account.
           </p>
